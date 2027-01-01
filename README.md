@@ -1,3 +1,5 @@
+> Fork of [Blockstream/garecovery](https://github.com/Blockstream/garecovery). The upstream README follows unchanged.
+
 Recover coins from GreenAddress wallets
 
 For more information on the GreenAddress service, subaccount types and
